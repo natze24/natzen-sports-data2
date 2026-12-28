@@ -20,6 +20,9 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Installer yt-dlp
+        run: pip install -U yt-dlp
+
       - name: Générer sports.json
         run: node update-sports.mjs
 
