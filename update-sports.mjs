@@ -1,4 +1,8 @@
 import fs from 'node:fs';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+
+const execFileAsync = promisify(execFile);
 
 const ENDPOINTS = {
   l1Matches: 'https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard',
@@ -12,14 +16,11 @@ const ENDPOINTS = {
 };
 
 const YOUTUBE_FEEDS = {
-  // OM - Le Phocéen
   omConferences: 'https://www.youtube.com/feeds/videos.xml?playlist_id=PLQokm4_lszOZ1BzS6OKQTj6itYLyE-E_F',
   omTroisiemeMiTemps: 'https://www.youtube.com/feeds/videos.xml?playlist_id=PLQokm4_lszOapv2qq0uWX-lERmFTZ1JVk',
-  // Chaîne Le Phocéen Officiel (filtrée sur "Talk Show" ci-dessous).
-  // Astuce : si vous avez l'ID exact de la playlist Talk Show, remplacez par ?playlist_id=PL...
   omChannel: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCSzx_YuvN_OpWRCjP83V4-Q',
-  // Chaîne officielle Ligue 1 (@Ligue1)
-  ligue1Channel: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1VQrr6p3Dbw3SYTyBMEM4w',
+  ligue1RssFallback: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC58LMAlfwtGRNR6Xpd4DlSA',
+  ligue1ChannelUrl: 'https://www.youtube.com/@Ligue1/videos',
 };
 
 async function fetchJson(url) {
@@ -64,9 +65,46 @@ async function fetchYoutubeFeed(url, { titleFilter = null, limit = 15 } = {}) {
 
     return videos.slice(0, limit);
   } catch (err) {
-    console.warn(`Flux YouTube indisponible (${url}):`, err.message);
+    console.warn(`Flux YouTube RSS indisponible (${url}):`, err.message);
     return [];
   }
+}
+
+async function fetchYoutubeWithYtDlp(channelUrl, limit = 60, fallbackRssUrl = null) {
+  try {
+    const { stdout } = await execFileAsync(
+      'yt-dlp',
+      ['--flat-playlist', '--playlist-end', String(limit), '-J', channelUrl],
+      { maxBuffer: 20 * 1024 * 1024 }
+    );
+    const data = JSON.parse(stdout);
+    const entries = data.entries || [];
+
+    const videos = entries
+      .filter((e) => e && e.id && e.title && e.title !== '[Private video]' && e.title !== '[Deleted video]')
+      .map((e) => {
+        let published = '';
+        if (e.upload_date && /^\d{8}$/.test(e.upload_date)) {
+          published = `${e.upload_date.slice(0, 4)}-${e.upload_date.slice(4, 6)}-${e.upload_date.slice(6, 8)}T00:00:00Z`;
+        }
+        return {
+          id: e.id,
+          title: e.title,
+          published,
+          thumbnail: `https://i.ytimg.com/vi/${e.id}/hqdefault.jpg`,
+          url: `https://www.youtube.com/watch?v=${e.id}`,
+        };
+      });
+
+    if (videos.length > 0) {
+      console.log(`yt-dlp : ${videos.length} vidéos récupérées pour ${channelUrl}`);
+      return videos;
+    }
+  } catch (err) {
+    console.warn(`yt-dlp a échoué pour ${channelUrl} (${err.message}), bascule sur RSS.`);
+  }
+
+  return fallbackRssUrl ? fetchYoutubeFeed(fallbackRssUrl, { limit: 15 }) : [];
 }
 
 function formatMatches(data) {
@@ -127,7 +165,7 @@ async function run() {
     fetchYoutubeFeed(YOUTUBE_FEEDS.omConferences, { limit: 15 }),
     fetchYoutubeFeed(YOUTUBE_FEEDS.omTroisiemeMiTemps, { limit: 15 }),
     fetchYoutubeFeed(YOUTUBE_FEEDS.omChannel, { titleFilter: 'talk show', limit: 15 }),
-    fetchYoutubeFeed(YOUTUBE_FEEDS.ligue1Channel, { limit: 15 }),
+    fetchYoutubeWithYtDlp(YOUTUBE_FEEDS.ligue1ChannelUrl, 60, YOUTUBE_FEEDS.ligue1RssFallback),
   ]);
 
   const canalKeywords = ['Canal+', 'CANAL+', 'Canal+ Foot', 'Canal+ Sport', 'Canal+ Live'];
@@ -171,7 +209,7 @@ async function run() {
   };
 
   fs.writeFileSync('sports.json', JSON.stringify(output, null, 2));
-  console.log('sports.json mis à jour avec compétitions + replays OM & Ligue 1.');
+  console.log('sports.json mis à jour avec succès.');
 }
 
 run().catch((err) => {
