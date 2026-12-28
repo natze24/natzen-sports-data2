@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:43:13.865Z",
+  "updatedAt": "2026-12-28T17:48:38.573Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -2743,13 +2743,13 @@
       {
         "id": "talkShow",
         "name": "Talk Show",
-        "openExternal": false,
+        "openExternal": true,
         "videos": []
       },
       {
         "id": "troisiemeMiTemps",
         "name": "3ème Mi-Temps",
-        "openExternal": false,
+        "openExternal": true,
         "videos": [
           {
             "id": "RMQcH6iEzMM",
@@ -2861,7 +2861,7 @@
       {
         "id": "conferencesPresse",
         "name": "Conférences de presse",
-        "openExternal": false,
+        "openExternal": true,
         "videos": [
           {
             "id": "cGCKe9zYNUM",
@@ -3396,6 +3396,223 @@
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/I86iW6g7Olc/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=I86iW6g7Olc"
+          }
+        ]
+      },
+      {
+        "id": "afterFootLigue1",
+        "name": "After Foot Ligue 1",
+        "openExternal": true,
+        "videos": [
+          {
+            "id": "8vfT4gu7bMU",
+            "title": "TRANSFER MARKET: Kenan Yıldız and Carlos Forbs to cover for Doué and Kvaratskhelia's injuries",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/8vfT4gu7bMU/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=8vfT4gu7bMU"
+          },
+          {
+            "id": "H3VC0wV9HLY",
+            "title": "OM: Mokolo advocates for \"internal recruitment\"",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/H3VC0wV9HLY/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=H3VC0wV9HLY"
+          },
+          {
+            "id": "MVcZ66KONlI",
+            "title": "\"3/4 of Ligue 1 clubs have a high-performing striker,\" says Mokolo",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/MVcZ66KONlI/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=MVcZ66KONlI"
+          },
+          {
+            "id": "4q7uI5wcXRw",
+            "title": "OM: Gouiri, Paixao, Hojbjerg... what would a successful transfer window look like for Marseille?",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/4q7uI5wcXRw/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=4q7uI5wcXRw"
+          },
+          {
+            "id": "Ae7-YN7YuLs",
+            "title": "TV Rights: \"Mind-blowing\" Riolo backs the dissenters",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/Ae7-YN7YuLs/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Ae7-YN7YuLs"
+          },
+          {
+            "id": "YcjinGCmxx8",
+            "title": "Ligue 1: \"A highly sought-after player,\" is Ganiou best equipped to succeed at a top club?",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/YcjinGCmxx8/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=YcjinGCmxx8"
+          },
+          {
+            "id": "RkCZIF8b51g",
+            "title": "Ligue 1: Sinayoko, Todibo, Ueda… hits and misses of the season's new signings",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/RkCZIF8b51g/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=RkCZIF8b51g"
+          },
+          {
+            "id": "gUBJmjtDgRo",
+            "title": "\"It's ABSOLUTELY INSANE,\" blasts Riolo regarding the revelations in the protesters' letter",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/gUBJmjtDgRo/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=gUBJmjtDgRo"
+          },
+          {
+            "id": "O71Z1KrJ_ws",
+            "title": "Ligue 1: Transfers, contract extensions… Gifts from The After",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/O71Z1KrJ_ws/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=O71Z1KrJ_ws"
+          },
+          {
+            "id": "sT4pKxruM28",
+            "title": "TV Rights: The \"madness\" of the league's decisions regarding the broadcaster",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/sT4pKxruM28/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=sT4pKxruM28"
+          },
+          {
+            "id": "rZu8-0ue7w0",
+            "title": "Luis Enrique, a \"blessing\" for the Titis",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/rZu8-0ue7w0/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=rZu8-0ue7w0"
+          },
+          {
+            "id": "kAvLlmKqyI4",
+            "title": "PSG: Luis Enrique is a \"blessing\" for the Parisian Titis",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/kAvLlmKqyI4/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=kAvLlmKqyI4"
+          },
+          {
+            "id": "66n3kNeagl4",
+            "title": "OM: Is extending Jeffrey de Lange a priority for the winter transfer window?",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/66n3kNeagl4/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=66n3kNeagl4"
+          },
+          {
+            "id": "fKEwCtKct9E",
+            "title": "Paris FC: “A very LVMH, very Upper East Side team”",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/fKEwCtKct9E/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=fKEwCtKct9E"
+          },
+          {
+            "id": "dulWKRST4OI",
+            "title": "OL is in trouble! I’m worried",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/dulWKRST4OI/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=dulWKRST4OI"
+          },
+          {
+            "id": "uYjdXgytq5M",
+            "title": "Paris FC: \"A very LVMH, very 16th Arrondissement team,\" laments Florent Gautreau",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/uYjdXgytq5M/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=uYjdXgytq5M"
+          },
+          {
+            "id": "_VRa1od3u3M",
+            "title": "\"It stinks, it scares me\": Walid Acherchour is worried about Olympique Lyonnais",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/_VRa1od3u3M/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=_VRa1od3u3M"
+          },
+          {
+            "id": "oLMIVaIjgFI",
+            "title": "US Endoume vs. OL (French Cup): US Endoume president looking for a stadium for the match",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/oLMIVaIjgFI/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=oLMIVaIjgFI"
+          },
+          {
+            "id": "SqyuU0HufxE",
+            "title": "Not looking great since Vicens took over",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/SqyuU0HufxE/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=SqyuU0HufxE"
+          },
+          {
+            "id": "NxBCE8xO9xw",
+            "title": "\"No matter the opponent, they play with total focus\": Chanot praises PSG's respect",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/NxBCE8xO9xw/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=NxBCE8xO9xw"
+          },
+          {
+            "id": "TcNJsoxsnUY",
+            "title": "Elton delighted by Quentin Ndjantou's development",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/TcNJsoxsnUY/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=TcNJsoxsnUY"
+          },
+          {
+            "id": "T1ufWnbKiLI",
+            "title": "\"RIDICULOUS\": Auxerre on the brink of elimination against an R1 team!",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/T1ufWnbKiLI/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=T1ufWnbKiLI"
+          },
+          {
+            "id": "NdvswaJCW88",
+            "title": "Coupe de France: \"PSG shows a lot of respect to their opponents,\" praises Maxime Chanot",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/NdvswaJCW88/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=NdvswaJCW88"
+          },
+          {
+            "id": "DNioP9nxMzQ",
+            "title": "OM: \"I find the sanctions against OM to be disproportionate,\" admits Gautreau",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/DNioP9nxMzQ/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=DNioP9nxMzQ"
+          },
+          {
+            "id": "YNa-emO9Tps",
+            "title": "OM DNCG: \"It's harsh,\" Acherchour says",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/YNa-emO9Tps/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=YNa-emO9Tps"
+          },
+          {
+            "id": "Je0C5nw_4_M",
+            "title": "\"If they didn't appeal\", one point deducted... could it have been WORSE for OM?",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/Je0C5nw_4_M/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Je0C5nw_4_M"
+          },
+          {
+            "id": "Dvw7RWrgHGo",
+            "title": "PSG: \"Cherki lacks the mental stamina to work with Enrique,\" Diaz believes",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/Dvw7RWrgHGo/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Dvw7RWrgHGo"
+          },
+          {
+            "id": "BFoSuLXNmHQ",
+            "title": "1-point penalty imposed by the DNCG... \"I don't understand how OM can accept this decision!\"",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/BFoSuLXNmHQ/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=BFoSuLXNmHQ"
+          },
+          {
+            "id": "nXuwePeOzgI",
+            "title": "Genesio, \"the safe bet\"",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/nXuwePeOzgI/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=nXuwePeOzgI"
+          },
+          {
+            "id": "gYghgrry3Yw",
+            "title": "\"AKLIOUCHE ? Il DEVRAIT MAL LE VIVRE !\"",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/gYghgrry3Yw/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=gYghgrry3Yw"
           }
         ]
       }
