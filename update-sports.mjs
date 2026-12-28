@@ -198,9 +198,9 @@ async function run() {
     },
     replays: {
       om: [
-        { id: 'talkShow', name: 'Talk Show', openExternal: false, videos: omTalk },
-        { id: 'troisiemeMiTemps', name: '3ème Mi-Temps', openExternal: false, videos: om3mt },
-        { id: 'conferencesPresse', name: 'Conférences de presse', openExternal: false, videos: omConf },
+        { id: 'talkShow', name: 'Talk Show', openExternal: true, videos: omTalk },
+        { id: 'troisiemeMiTemps', name: '3ème Mi-Temps', openExternal: true, videos: om3mt },
+        { id: 'conferencesPresse', name: 'Conférences de presse', openExternal: true, videos: omConf },
       ],
       ligue1: [
         { id: 'ligue1Official', name: 'Ligue 1 Officiel', openExternal: true, videos: l1Videos },
