@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:45:26.155Z",
+  "updatedAt": "2026-12-28T08:55:51.118Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -1853,11 +1853,13 @@
       {
         "id": "talkShow",
         "name": "Talk Show",
+        "openExternal": false,
         "videos": []
       },
       {
         "id": "troisiemeMiTemps",
         "name": "3ème Mi-Temps",
+        "openExternal": false,
         "videos": [
           {
             "id": "RMQcH6iEzMM",
@@ -1969,6 +1971,7 @@
       {
         "id": "conferencesPresse",
         "name": "Conférences de presse",
+        "openExternal": false,
         "videos": [
           {
             "id": "cGCKe9zYNUM",
@@ -2082,6 +2085,7 @@
       {
         "id": "ligue1Official",
         "name": "Ligue 1 Officiel",
+        "openExternal": true,
         "videos": [
           {
             "id": "5GVTbjgEr8M",
