@@ -13,6 +13,12 @@ const ENDPOINTS = {
   uclStandings: 'https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings',
   uelMatches: 'https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard',
   uelStandings: 'https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.europa/standings',
+  plMatches: 'https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard',
+  plStandings: 'https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings',
+  ligaMatches: 'https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard',
+  ligaStandings: 'https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings',
+  serieAMatches: 'https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard',
+  serieAStandings: 'https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings',
 };
 
 const YOUTUBE_FEEDS = {
@@ -152,6 +158,7 @@ function formatStandings(data) {
 async function run() {
   const [
     l1M, l1S, l2M, l2S, uclM, uclS, uelM, uelS,
+    plM, plS, ligaM, ligaS, serieAM, serieAS,
     omConf, om3mt, omTalk, l1Videos,
   ] = await Promise.all([
     fetchJson(ENDPOINTS.l1Matches),
@@ -162,6 +169,12 @@ async function run() {
     fetchJson(ENDPOINTS.uclStandings),
     fetchJson(ENDPOINTS.uelMatches),
     fetchJson(ENDPOINTS.uelStandings),
+    fetchJson(ENDPOINTS.plMatches),
+    fetchJson(ENDPOINTS.plStandings),
+    fetchJson(ENDPOINTS.ligaMatches),
+    fetchJson(ENDPOINTS.ligaStandings),
+    fetchJson(ENDPOINTS.serieAMatches),
+    fetchJson(ENDPOINTS.serieAStandings),
     fetchYoutubeFeed(YOUTUBE_FEEDS.omConferences, { limit: 15 }),
     fetchYoutubeFeed(YOUTUBE_FEEDS.omTroisiemeMiTemps, { limit: 15 }),
     fetchYoutubeFeed(YOUTUBE_FEEDS.omChannel, { titleFilter: 'talk show', limit: 15 }),
@@ -169,6 +182,8 @@ async function run() {
   ]);
 
   const canalKeywords = ['Canal+', 'CANAL+', 'Canal+ Foot', 'Canal+ Sport', 'Canal+ Live'];
+  const beinKeywords = ['beIN SPORTS', 'beIN Sports', 'BEIN'];
+  const daznKeywords = ['DAZN', 'DAZN 1', 'DAZN 2'];
 
   const output = {
     updatedAt: new Date().toISOString(),
@@ -180,7 +195,7 @@ async function run() {
     },
     ligue2: {
       name: 'Ligue 2',
-      channelKeywords: ['beIN SPORTS', 'beIN Sports', 'BEIN'],
+      channelKeywords: beinKeywords,
       matches: formatMatches(l2M),
       standings: formatStandings(l2S),
     },
@@ -196,11 +211,29 @@ async function run() {
       matches: formatMatches(uelM),
       standings: formatStandings(uelS),
     },
+    premierLeague: {
+      name: 'Premier League',
+      channelKeywords: canalKeywords,
+      matches: formatMatches(plM),
+      standings: formatStandings(plS),
+    },
+    laLiga: {
+      name: 'La Liga',
+      channelKeywords: beinKeywords,
+      matches: formatMatches(ligaM),
+      standings: formatStandings(ligaS),
+    },
+    serieA: {
+      name: 'Serie A',
+      channelKeywords: daznKeywords,
+      matches: formatMatches(serieAM),
+      standings: formatStandings(serieAS),
+    },
     replays: {
       om: [
-        { id: 'talkShow', name: 'Talk Show', openExternal: true, videos: omTalk },
-        { id: 'troisiemeMiTemps', name: '3ème Mi-Temps', openExternal: true, videos: om3mt },
-        { id: 'conferencesPresse', name: 'Conférences de presse', openExternal: true, videos: omConf },
+        { id: 'talkShow', name: 'Talk Show', openExternal: false, videos: omTalk },
+        { id: 'troisiemeMiTemps', name: '3ème Mi-Temps', openExternal: false, videos: om3mt },
+        { id: 'conferencesPresse', name: 'Conférences de presse', openExternal: false, videos: omConf },
       ],
       ligue1: [
         { id: 'ligue1Official', name: 'Ligue 1 Officiel', openExternal: true, videos: l1Videos },
@@ -209,7 +242,7 @@ async function run() {
   };
 
   fs.writeFileSync('sports.json', JSON.stringify(output, null, 2));
-  console.log('sports.json mis à jour avec succès.');
+  console.log('sports.json mis à jour avec 7 compétitions + replays.');
 }
 
 run().catch((err) => {
