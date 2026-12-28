@@ -27,6 +27,8 @@ const YOUTUBE_FEEDS = {
   omChannel: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCSzx_YuvN_OpWRCjP83V4-Q',
   ligue1RssFallback: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC58LMAlfwtGRNR6Xpd4DlSA',
   ligue1ChannelUrl: 'https://www.youtube.com/@Ligue1/videos',
+  afterFootL1PlaylistUrl: 'https://www.youtube.com/playlist?list=PLKWvyOAGSD18',
+  afterFootL1RssFallback: 'https://www.youtube.com/feeds/videos.xml?playlist_id=PLKWvyOAGSD18',
 };
 
 async function fetchJson(url) {
@@ -76,11 +78,11 @@ async function fetchYoutubeFeed(url, { titleFilter = null, limit = 15 } = {}) {
   }
 }
 
-async function fetchYoutubeWithYtDlp(channelUrl, limit = 60, fallbackRssUrl = null) {
+async function fetchYoutubeWithYtDlp(targetUrl, limit = 60, fallbackRssUrl = null) {
   try {
     const { stdout } = await execFileAsync(
       'yt-dlp',
-      ['--flat-playlist', '--playlist-end', String(limit), '-J', channelUrl],
+      ['--flat-playlist', '--playlist-end', String(limit), '-J', targetUrl],
       { maxBuffer: 20 * 1024 * 1024 }
     );
     const data = JSON.parse(stdout);
@@ -103,11 +105,11 @@ async function fetchYoutubeWithYtDlp(channelUrl, limit = 60, fallbackRssUrl = nu
       });
 
     if (videos.length > 0) {
-      console.log(`yt-dlp : ${videos.length} vidéos récupérées pour ${channelUrl}`);
+      console.log(`yt-dlp : ${videos.length} vidéos récupérées pour ${targetUrl}`);
       return videos;
     }
   } catch (err) {
-    console.warn(`yt-dlp a échoué pour ${channelUrl} (${err.message}), bascule sur RSS.`);
+    console.warn(`yt-dlp a échoué pour ${targetUrl} (${err.message}), bascule sur RSS.`);
   }
 
   return fallbackRssUrl ? fetchYoutubeFeed(fallbackRssUrl, { limit: 15 }) : [];
@@ -159,7 +161,7 @@ async function run() {
   const [
     l1M, l1S, l2M, l2S, uclM, uclS, uelM, uelS,
     plM, plS, ligaM, ligaS, serieAM, serieAS,
-    omConf, om3mt, omTalk, l1Videos,
+    omConf, om3mt, omTalk, l1Videos, afterFootL1Videos,
   ] = await Promise.all([
     fetchJson(ENDPOINTS.l1Matches),
     fetchJson(ENDPOINTS.l1Standings),
@@ -179,6 +181,7 @@ async function run() {
     fetchYoutubeFeed(YOUTUBE_FEEDS.omTroisiemeMiTemps, { limit: 15 }),
     fetchYoutubeFeed(YOUTUBE_FEEDS.omChannel, { titleFilter: 'talk show', limit: 15 }),
     fetchYoutubeWithYtDlp(YOUTUBE_FEEDS.ligue1ChannelUrl, 60, YOUTUBE_FEEDS.ligue1RssFallback),
+    fetchYoutubeWithYtDlp(YOUTUBE_FEEDS.afterFootL1PlaylistUrl, 30, YOUTUBE_FEEDS.afterFootL1RssFallback),
   ]);
 
   const canalKeywords = ['Canal+', 'CANAL+', 'Canal+ Foot', 'Canal+ Sport', 'Canal+ Live'];
@@ -231,18 +234,19 @@ async function run() {
     },
     replays: {
       om: [
-        { id: 'talkShow', name: 'Talk Show', openExternal: false, videos: omTalk },
-        { id: 'troisiemeMiTemps', name: '3ème Mi-Temps', openExternal: false, videos: om3mt },
-        { id: 'conferencesPresse', name: 'Conférences de presse', openExternal: false, videos: omConf },
+        { id: 'talkShow', name: 'Talk Show', openExternal: true, videos: omTalk },
+        { id: 'troisiemeMiTemps', name: '3ème Mi-Temps', openExternal: true, videos: om3mt },
+        { id: 'conferencesPresse', name: 'Conférences de presse', openExternal: true, videos: omConf },
       ],
       ligue1: [
         { id: 'ligue1Official', name: 'Ligue 1 Officiel', openExternal: true, videos: l1Videos },
+        { id: 'afterFootLigue1', name: 'After Foot Ligue 1', openExternal: true, videos: afterFootL1Videos },
       ],
     },
   };
 
   fs.writeFileSync('sports.json', JSON.stringify(output, null, 2));
-  console.log('sports.json mis à jour avec 7 compétitions + replays.');
+  console.log('sports.json mis à jour avec 7 compétitions + replays OM, Ligue 1 & After Foot.');
 }
 
 run().catch((err) => {
