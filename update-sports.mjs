@@ -5,6 +5,10 @@ const ENDPOINTS = {
   l1Standings: 'https://site.web.api.espn.com/apis/v2/sports/soccer/fra.1/standings',
   l2Matches: 'https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard',
   l2Standings: 'https://site.web.api.espn.com/apis/v2/sports/soccer/fra.2/standings',
+  uclMatches: 'https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard',
+  uclStandings: 'https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings',
+  uelMatches: 'https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard',
+  uelStandings: 'https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.europa/standings',
 };
 
 async function fetchJson(url) {
@@ -56,29 +60,49 @@ function formatStandings(data) {
 }
 
 async function run() {
-  const [l1M, l1S, l2M, l2S] = await Promise.all([
+  const [l1M, l1S, l2M, l2S, uclM, uclS, uelM, uelS] = await Promise.all([
     fetchJson(ENDPOINTS.l1Matches),
     fetchJson(ENDPOINTS.l1Standings),
     fetchJson(ENDPOINTS.l2Matches),
     fetchJson(ENDPOINTS.l2Standings),
+    fetchJson(ENDPOINTS.uclMatches),
+    fetchJson(ENDPOINTS.uclStandings),
+    fetchJson(ENDPOINTS.uelMatches),
+    fetchJson(ENDPOINTS.uelStandings),
   ]);
+
+  const canalKeywords = ['Canal+', 'CANAL+', 'Canal+ Foot', 'Canal+ Sport', 'Canal+ Live'];
 
   const output = {
     updatedAt: new Date().toISOString(),
     ligue1: {
+      name: 'Ligue 1',
       channelKeywords: ['Ligue 1+', 'Ligue 1 +', 'L1+'],
       matches: formatMatches(l1M),
       standings: formatStandings(l1S),
     },
     ligue2: {
+      name: 'Ligue 2',
       channelKeywords: ['beIN SPORTS', 'beIN Sports', 'BEIN'],
       matches: formatMatches(l2M),
       standings: formatStandings(l2S),
     },
+    championsLeague: {
+      name: 'Ligue des Champions',
+      channelKeywords: canalKeywords,
+      matches: formatMatches(uclM),
+      standings: formatStandings(uclS),
+    },
+    europaLeague: {
+      name: 'Ligue Europa',
+      channelKeywords: canalKeywords,
+      matches: formatMatches(uelM),
+      standings: formatStandings(uelS),
+    },
   };
 
   fs.writeFileSync('sports.json', JSON.stringify(output, null, 2));
-  console.log('sports.json mis à jour avec succès.');
+  console.log('sports.json mis à jour avec Ligue 1, Ligue 2, Ligue des Champions et Ligue Europa.');
 }
 
 run().catch((err) => {
