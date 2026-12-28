@@ -48,7 +48,9 @@ function decodeXml(str = '') {
 
 async function fetchYoutubeFeed(url, { titleFilter = null, limit = 15 } = {}) {
   try {
-    const res = await fetch(url);
+    const res = await fetch(url, {
+      headers: { 'Accept-Language': 'fr-FR,fr;q=0.9' },
+    });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const xml = await res.text();
     const entries = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)];
@@ -82,7 +84,14 @@ async function fetchYoutubeWithYtDlp(targetUrl, limit = 60, fallbackRssUrl = nul
   try {
     const { stdout } = await execFileAsync(
       'yt-dlp',
-      ['--flat-playlist', '--playlist-end', String(limit), '-J', targetUrl],
+      [
+        '--flat-playlist',
+        '--playlist-end', String(limit),
+        '--extractor-args', 'youtube:lang=fr',
+        '--add-header', 'Accept-Language:fr-FR,fr;q=0.9',
+        '-J',
+        targetUrl,
+      ],
       { maxBuffer: 20 * 1024 * 1024 }
     );
     const data = JSON.parse(stdout);
@@ -246,7 +255,7 @@ async function run() {
   };
 
   fs.writeFileSync('sports.json', JSON.stringify(output, null, 2));
-  console.log('sports.json mis à jour avec 7 compétitions + replays OM, Ligue 1 & After Foot.');
+  console.log('sports.json mis à jour avec 7 compétitions + replays en français.');
 }
 
 run().catch((err) => {
