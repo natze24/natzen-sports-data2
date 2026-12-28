@@ -1,6 +1,7 @@
 {
-  "updatedAt": "2026-12-28T06:32:17.267Z",
+  "updatedAt": "2026-12-28T06:37:47.084Z",
   "ligue1": {
+    "name": "Ligue 1",
     "channelKeywords": [
       "Ligue 1+",
       "Ligue 1 +",
@@ -290,6 +291,7 @@
     ]
   },
   "ligue2": {
+    "name": "Ligue 2",
     "channelKeywords": [
       "beIN SPORTS",
       "beIN Sports",
@@ -591,6 +593,1258 @@
         "lost": 10,
         "diff": "-12",
         "points": 11
+      }
+    ]
+  },
+  "championsLeague": {
+    "name": "Ligue des Champions",
+    "channelKeywords": [
+      "Canal+",
+      "CANAL+",
+      "Canal+ Foot",
+      "Canal+ Sport",
+      "Canal+ Live"
+    ],
+    "matches": [
+      {
+        "id": "401915283",
+        "date": "2026-12-09T17:45Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Real Betis",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Como",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401915282",
+        "date": "2026-12-09T17:45Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Slovan Bratislava",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Shakhtar Donetsk",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+          "score": "3"
+        }
+      },
+      {
+        "id": "401915367",
+        "date": "2026-12-09T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Arsenal",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "score": "2"
+        },
+        "away": {
+          "name": "Real Madrid",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": "4"
+        }
+      },
+      {
+        "id": "401915368",
+        "date": "2026-12-09T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Borussia Dortmund",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "score": "2"
+        },
+        "away": {
+          "name": "Internazionale",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "score": "1"
+        }
+      },
+      {
+        "id": "401915281",
+        "date": "2026-12-09T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "LASK Linz",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+          "score": "2"
+        },
+        "away": {
+          "name": "Fenerbahce",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "score": "2"
+        }
+      },
+      {
+        "id": "401915370",
+        "date": "2026-12-09T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Lens",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+          "score": "4"
+        },
+        "away": {
+          "name": "Bodo/Glimt",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401915369",
+        "date": "2026-12-09T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Liverpool",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "score": "1"
+        },
+        "away": {
+          "name": "FC Porto",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+          "score": "2"
+        }
+      },
+      {
+        "id": "401915366",
+        "date": "2026-12-09T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "PSV Eindhoven",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "score": "1"
+        },
+        "away": {
+          "name": "Atlético Madrid",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "score": "1"
+        }
+      },
+      {
+        "id": "401915365",
+        "date": "2026-12-09T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "VfB Stuttgart",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Lille",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+          "score": "1"
+        }
+      }
+    ],
+    "standings": [
+      {
+        "rank": 1,
+        "team": "Real Madrid",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+        "played": 6,
+        "won": 6,
+        "drawn": 0,
+        "lost": 0,
+        "diff": "+12",
+        "points": 18
+      },
+      {
+        "rank": 2,
+        "team": "Barcelona",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "played": 6,
+        "won": 5,
+        "drawn": 0,
+        "lost": 1,
+        "diff": "+12",
+        "points": 15
+      },
+      {
+        "rank": 3,
+        "team": "Paris Saint-Germain",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+        "played": 6,
+        "won": 4,
+        "drawn": 2,
+        "lost": 0,
+        "diff": "+15",
+        "points": 14
+      },
+      {
+        "rank": 4,
+        "team": "Como",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+        "played": 6,
+        "won": 4,
+        "drawn": 1,
+        "lost": 1,
+        "diff": "+14",
+        "points": 13
+      },
+      {
+        "rank": 5,
+        "team": "Real Betis",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+        "played": 6,
+        "won": 4,
+        "drawn": 1,
+        "lost": 1,
+        "diff": "+4",
+        "points": 13
+      },
+      {
+        "rank": 6,
+        "team": "Borussia Dortmund",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+        "played": 6,
+        "won": 4,
+        "drawn": 1,
+        "lost": 1,
+        "diff": "+3",
+        "points": 13
+      },
+      {
+        "rank": 7,
+        "team": "Liverpool",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "played": 6,
+        "won": 4,
+        "drawn": 0,
+        "lost": 2,
+        "diff": "+6",
+        "points": 12
+      },
+      {
+        "rank": 8,
+        "team": "Sporting CP",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 2,
+        "lost": 1,
+        "diff": "+4",
+        "points": 11
+      },
+      {
+        "rank": 9,
+        "team": "Arsenal",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 2,
+        "lost": 1,
+        "diff": "+3",
+        "points": 11
+      },
+      {
+        "rank": 10,
+        "team": "Aston Villa",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 1,
+        "lost": 2,
+        "diff": "+5",
+        "points": 10
+      },
+      {
+        "rank": 11,
+        "team": "Manchester City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 1,
+        "lost": 2,
+        "diff": "+4",
+        "points": 10
+      },
+      {
+        "rank": 12,
+        "team": "Galatasaray",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 1,
+        "lost": 2,
+        "diff": "0",
+        "points": 10
+      },
+      {
+        "rank": 13,
+        "team": "Internazionale",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 0,
+        "lost": 3,
+        "diff": "+3",
+        "points": 9
+      },
+      {
+        "rank": 14,
+        "team": "FC Porto",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 0,
+        "lost": 3,
+        "diff": "+1",
+        "points": 9
+      },
+      {
+        "rank": 15,
+        "team": "Club Brugge",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 0,
+        "lost": 3,
+        "diff": "0",
+        "points": 9
+      },
+      {
+        "rank": 16,
+        "team": "Villarreal",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 0,
+        "lost": 3,
+        "diff": "-3",
+        "points": 9
+      },
+      {
+        "rank": 17,
+        "team": "Fenerbahce",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 3,
+        "lost": 1,
+        "diff": "-4",
+        "points": 9
+      },
+      {
+        "rank": 18,
+        "team": "Bayern Munich",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 2,
+        "lost": 2,
+        "diff": "+4",
+        "points": 8
+      },
+      {
+        "rank": 19,
+        "team": "Atlético Madrid",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 2,
+        "lost": 2,
+        "diff": "+1",
+        "points": 8
+      },
+      {
+        "rank": 20,
+        "team": "Manchester United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 2,
+        "lost": 2,
+        "diff": "0",
+        "points": 8
+      },
+      {
+        "rank": 21,
+        "team": "Shakhtar Donetsk",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 1,
+        "lost": 3,
+        "diff": "+2",
+        "points": 7
+      },
+      {
+        "rank": 22,
+        "team": "LASK Linz",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 1,
+        "lost": 3,
+        "diff": "0",
+        "points": 7
+      },
+      {
+        "rank": 23,
+        "team": "VfB Stuttgart",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 1,
+        "lost": 3,
+        "diff": "0",
+        "points": 7
+      },
+      {
+        "rank": 24,
+        "team": "Viking FK",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 1,
+        "lost": 3,
+        "diff": "-2",
+        "points": 7
+      },
+      {
+        "rank": 25,
+        "team": "Napoli",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 1,
+        "lost": 3,
+        "diff": "-4",
+        "points": 7
+      },
+      {
+        "rank": 26,
+        "team": "RB Leipzig",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 1,
+        "lost": 3,
+        "diff": "-4",
+        "points": 7
+      },
+      {
+        "rank": 27,
+        "team": "Lille",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 1,
+        "lost": 3,
+        "diff": "-4",
+        "points": 7
+      },
+      {
+        "rank": 28,
+        "team": "Bodo/Glimt",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 1,
+        "lost": 3,
+        "diff": "-8",
+        "points": 7
+      },
+      {
+        "rank": 29,
+        "team": "AS Roma",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 3,
+        "lost": 2,
+        "diff": "+2",
+        "points": 6
+      },
+      {
+        "rank": 30,
+        "team": "Lens",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 0,
+        "lost": 4,
+        "diff": "-10",
+        "points": 6
+      },
+      {
+        "rank": 31,
+        "team": "PSV Eindhoven",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 2,
+        "lost": 3,
+        "diff": "-5",
+        "points": 5
+      },
+      {
+        "rank": 32,
+        "team": "Slavia Prague",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 1,
+        "lost": 4,
+        "diff": "-3",
+        "points": 4
+      },
+      {
+        "rank": 33,
+        "team": "AEK Athens",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 1,
+        "lost": 4,
+        "diff": "-7",
+        "points": 4
+      },
+      {
+        "rank": 34,
+        "team": "Feyenoord Rotterdam",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 0,
+        "lost": 5,
+        "diff": "-9",
+        "points": 3
+      },
+      {
+        "rank": 35,
+        "team": "Sabah FK",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 0,
+        "lost": 5,
+        "diff": "-11",
+        "points": 3
+      },
+      {
+        "rank": 36,
+        "team": "Slovan Bratislava",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+        "played": 6,
+        "won": 0,
+        "drawn": 0,
+        "lost": 6,
+        "diff": "-21",
+        "points": 0
+      }
+    ]
+  },
+  "europaLeague": {
+    "name": "Ligue Europa",
+    "channelKeywords": [
+      "Canal+",
+      "CANAL+",
+      "Canal+ Foot",
+      "Canal+ Sport",
+      "Canal+ Live"
+    ],
+    "matches": [
+      {
+        "id": "401915511",
+        "date": "2026-12-10T17:45Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Anderlecht",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
+          "score": "1"
+        },
+        "away": {
+          "name": "TSG Hoffenheim",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "score": "4"
+        }
+      },
+      {
+        "id": "401915500",
+        "date": "2026-12-10T17:45Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Ararat-Armenia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
+          "score": "2"
+        },
+        "away": {
+          "name": "NEC Nijmegen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+          "score": "3"
+        }
+      },
+      {
+        "id": "401915494",
+        "date": "2026-12-10T17:45Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "AZ Alkmaar",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+          "score": "1"
+        },
+        "away": {
+          "name": "SK Sturm Graz",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401915499",
+        "date": "2026-12-10T17:45Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Hapoel Be'er",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
+          "score": "1"
+        },
+        "away": {
+          "name": "Juventus",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "score": "5"
+        }
+      },
+      {
+        "id": "401915496",
+        "date": "2026-12-10T17:45Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Jagiellonia Bialystok",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
+          "score": "2"
+        },
+        "away": {
+          "name": "Crystal Palace",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "score": "2"
+        }
+      },
+      {
+        "id": "401915495",
+        "date": "2026-12-10T17:45Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Marseille",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+          "score": "1"
+        },
+        "away": {
+          "name": "Celta Vigo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "score": "1"
+        }
+      },
+      {
+        "id": "401915487",
+        "date": "2026-12-10T17:45Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "NK Celje",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
+          "score": "1"
+        },
+        "away": {
+          "name": "Olympiacos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+          "score": "1"
+        }
+      },
+      {
+        "id": "401915498",
+        "date": "2026-12-10T17:45Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Omonia Nicosia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
+          "score": "2"
+        },
+        "away": {
+          "name": "Celtic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+          "score": "3"
+        }
+      },
+      {
+        "id": "401915497",
+        "date": "2026-12-10T17:45Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Stade Rennais",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+          "score": "2"
+        },
+        "away": {
+          "name": "Dinamo Zagreb",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
+          "score": "1"
+        }
+      },
+      {
+        "id": "401915493",
+        "date": "2026-12-10T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "AC Milan",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "score": "3"
+        },
+        "away": {
+          "name": "Sunderland",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401915488",
+        "date": "2026-12-10T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "AFC Bournemouth",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "score": "2"
+        },
+        "away": {
+          "name": "Viktoria Plzen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
+          "score": "3"
+        }
+      },
+      {
+        "id": "401915492",
+        "date": "2026-12-10T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Bayer Leverkusen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "score": "4"
+        },
+        "away": {
+          "name": "Besiktas",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401915491",
+        "date": "2026-12-10T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Benfica",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+          "score": "6"
+        },
+        "away": {
+          "name": "OFI Crete",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+          "score": "1"
+        }
+      },
+      {
+        "id": "401915486",
+        "date": "2026-12-10T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Lech Poznan",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
+          "score": "2"
+        },
+        "away": {
+          "name": "Ferencvaros",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
+          "score": "1"
+        }
+      },
+      {
+        "id": "401915510",
+        "date": "2026-12-10T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Levski Sofia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
+          "score": "3"
+        },
+        "away": {
+          "name": "Lillestrom",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
+          "score": "3"
+        }
+      },
+      {
+        "id": "401915485",
+        "date": "2026-12-10T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Lyon",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+          "score": "2"
+        },
+        "away": {
+          "name": "Union St.-Gilloise",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+          "score": "2"
+        }
+      },
+      {
+        "id": "401915489",
+        "date": "2026-12-10T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "RB Salzburg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
+          "score": "1"
+        },
+        "away": {
+          "name": "Sparta Prague",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401915490",
+        "date": "2026-12-10T20:00Z",
+        "status": "post",
+        "statusDetail": "FT",
+        "home": {
+          "name": "Real Sociedad",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "score": "3"
+        },
+        "away": {
+          "name": "Torreense",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
+          "score": "2"
+        }
+      }
+    ],
+    "standings": [
+      {
+        "rank": 1,
+        "team": "Juventus",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+        "played": 6,
+        "won": 5,
+        "drawn": 1,
+        "lost": 0,
+        "diff": "+14",
+        "points": 16
+      },
+      {
+        "rank": 2,
+        "team": "Bayer Leverkusen",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+        "played": 6,
+        "won": 5,
+        "drawn": 0,
+        "lost": 1,
+        "diff": "+13",
+        "points": 15
+      },
+      {
+        "rank": 3,
+        "team": "Benfica",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+        "played": 6,
+        "won": 5,
+        "drawn": 0,
+        "lost": 1,
+        "diff": "+11",
+        "points": 15
+      },
+      {
+        "rank": 4,
+        "team": "AFC Bournemouth",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+        "played": 6,
+        "won": 5,
+        "drawn": 0,
+        "lost": 1,
+        "diff": "+9",
+        "points": 15
+      },
+      {
+        "rank": 5,
+        "team": "Ferencvaros",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
+        "played": 6,
+        "won": 4,
+        "drawn": 1,
+        "lost": 1,
+        "diff": "+7",
+        "points": 13
+      },
+      {
+        "rank": 6,
+        "team": "NEC Nijmegen",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+        "played": 6,
+        "won": 4,
+        "drawn": 1,
+        "lost": 1,
+        "diff": "+2",
+        "points": 13
+      },
+      {
+        "rank": 7,
+        "team": "Union St.-Gilloise",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 3,
+        "lost": 0,
+        "diff": "+8",
+        "points": 12
+      },
+      {
+        "rank": 8,
+        "team": "AZ Alkmaar",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+        "played": 6,
+        "won": 4,
+        "drawn": 0,
+        "lost": 2,
+        "diff": "+6",
+        "points": 12
+      },
+      {
+        "rank": 9,
+        "team": "Olympiacos",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 2,
+        "lost": 1,
+        "diff": "+1",
+        "points": 11
+      },
+      {
+        "rank": 10,
+        "team": "TSG Hoffenheim",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 1,
+        "lost": 2,
+        "diff": "+5",
+        "points": 10
+      },
+      {
+        "rank": 11,
+        "team": "Besiktas",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 1,
+        "lost": 2,
+        "diff": "0",
+        "points": 10
+      },
+      {
+        "rank": 12,
+        "team": "RB Salzburg",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 1,
+        "lost": 2,
+        "diff": "-2",
+        "points": 10
+      },
+      {
+        "rank": 13,
+        "team": "Crystal Palace",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 3,
+        "lost": 1,
+        "diff": "+4",
+        "points": 9
+      },
+      {
+        "rank": 14,
+        "team": "AC Milan",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 0,
+        "lost": 3,
+        "diff": "+2",
+        "points": 9
+      },
+      {
+        "rank": 15,
+        "team": "Anderlecht",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 0,
+        "lost": 3,
+        "diff": "+2",
+        "points": 9
+      },
+      {
+        "rank": 16,
+        "team": "Viktoria Plzen",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 0,
+        "lost": 3,
+        "diff": "+1",
+        "points": 9
+      },
+      {
+        "rank": 17,
+        "team": "Stade Rennais",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 3,
+        "lost": 1,
+        "diff": "0",
+        "points": 9
+      },
+      {
+        "rank": 18,
+        "team": "Lyon",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 3,
+        "lost": 1,
+        "diff": "-1",
+        "points": 9
+      },
+      {
+        "rank": 19,
+        "team": "Celtic",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+        "played": 6,
+        "won": 3,
+        "drawn": 0,
+        "lost": 3,
+        "diff": "-3",
+        "points": 9
+      },
+      {
+        "rank": 20,
+        "team": "Real Sociedad",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 2,
+        "lost": 2,
+        "diff": "+5",
+        "points": 8
+      },
+      {
+        "rank": 21,
+        "team": "Levski Sofia",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 2,
+        "lost": 2,
+        "diff": "0",
+        "points": 8
+      },
+      {
+        "rank": 22,
+        "team": "Sunderland",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 2,
+        "lost": 2,
+        "diff": "-3",
+        "points": 8
+      },
+      {
+        "rank": 23,
+        "team": "Dinamo Zagreb",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 1,
+        "lost": 3,
+        "diff": "-2",
+        "points": 7
+      },
+      {
+        "rank": 24,
+        "team": "Marseille",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 1,
+        "lost": 3,
+        "diff": "-3",
+        "points": 7
+      },
+      {
+        "rank": 25,
+        "team": "Torreense",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 0,
+        "lost": 4,
+        "diff": "-4",
+        "points": 6
+      },
+      {
+        "rank": 26,
+        "team": "NK Celje",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 3,
+        "lost": 2,
+        "diff": "-4",
+        "points": 6
+      },
+      {
+        "rank": 27,
+        "team": "Omonia Nicosia",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 0,
+        "lost": 4,
+        "diff": "-5",
+        "points": 6
+      },
+      {
+        "rank": 28,
+        "team": "OFI Crete",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+        "played": 6,
+        "won": 2,
+        "drawn": 0,
+        "lost": 4,
+        "diff": "-6",
+        "points": 6
+      },
+      {
+        "rank": 29,
+        "team": "Jagiellonia Bialystok",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 2,
+        "lost": 3,
+        "diff": "-3",
+        "points": 5
+      },
+      {
+        "rank": 30,
+        "team": "Lech Poznan",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 2,
+        "lost": 3,
+        "diff": "-9",
+        "points": 5
+      },
+      {
+        "rank": 31,
+        "team": "Sparta Prague",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 1,
+        "lost": 4,
+        "diff": "-3",
+        "points": 4
+      },
+      {
+        "rank": 32,
+        "team": "Celta Vigo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 1,
+        "lost": 4,
+        "diff": "-3",
+        "points": 4
+      },
+      {
+        "rank": 33,
+        "team": "SK Sturm Graz",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
+        "played": 6,
+        "won": 1,
+        "drawn": 1,
+        "lost": 4,
+        "diff": "-6",
+        "points": 4
+      },
+      {
+        "rank": 34,
+        "team": "Lillestrom",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
+        "played": 6,
+        "won": 0,
+        "drawn": 3,
+        "lost": 3,
+        "diff": "-8",
+        "points": 3
+      },
+      {
+        "rank": 35,
+        "team": "Hapoel Be'er",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
+        "played": 6,
+        "won": 0,
+        "drawn": 1,
+        "lost": 5,
+        "diff": "-12",
+        "points": 1
+      },
+      {
+        "rank": 36,
+        "team": "Ararat-Armenia",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
+        "played": 6,
+        "won": 0,
+        "drawn": 0,
+        "lost": 6,
+        "diff": "-13",
+        "points": 0
       }
     ]
   }
