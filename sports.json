@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:45:21.341Z",
+  "updatedAt": "2026-12-29T16:45:02.972Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -2978,6 +2978,13 @@
         "openExternal": true,
         "videos": [
           {
+            "id": "yuVcCEZa47E",
+            "title": "MA PETITE TOURNÉE À AUXERRE ET AU PSG 🎅🏼| Ma petite tournée #3",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/yuVcCEZa47E/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=yuVcCEZa47E"
+          },
+          {
             "id": "5GVTbjgEr8M",
             "title": "LE MANS FC : DE LA 6E DIVISION À LA LIGUE 1, L'INCROYABLE RENAISSANCE",
             "published": "",
@@ -3389,13 +3396,6 @@
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/7MUfKiPJkso/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7MUfKiPJkso"
-          },
-          {
-            "id": "I86iW6g7Olc",
-            "title": "PARIS SAINT-GERMAIN - FC LORIENT (2-0) | Journée 12 - Ligue 1 McDonald's 26/27",
-            "published": "",
-            "thumbnail": "https://i.ytimg.com/vi/I86iW6g7Olc/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=I86iW6g7Olc"
           }
         ]
       },
@@ -3518,14 +3518,14 @@
           },
           {
             "id": "_VRa1od3u3M",
-            "title": "Olympique Lyonnais : Faut-il tirer la sonnette d'alarme ?",
+            "title": "OL ? \"Je suis très inquiet pour la suite de la saison\", raconte Acherchour",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/_VRa1od3u3M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=_VRa1od3u3M"
           },
           {
             "id": "oLMIVaIjgFI",
-            "title": "US Endoume - OL (Coupe de France) : Le président de l'US Endoume cherche un stade pour la rencontre",
+            "title": "Qualifié en 16e de finale de Coupe de France, le président de l'US Endoume est l'invité de l'After",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/oLMIVaIjgFI/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=oLMIVaIjgFI"
