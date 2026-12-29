@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:45:42.374Z",
+  "updatedAt": "2026-12-29T19:46:50.931Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -1861,8 +1861,8 @@
       {
         "id": "401879190",
         "date": "2026-12-29T19:30Z",
-        "status": "pre",
-        "statusDetail": "Scheduled",
+        "status": "in",
+        "statusDetail": "16'",
         "home": {
           "name": "Hull City",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
@@ -1871,18 +1871,18 @@
         "away": {
           "name": "Leeds United",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "score": "0"
+          "score": "1"
         }
       },
       {
         "id": "401879186",
         "date": "2026-12-29T19:30Z",
-        "status": "pre",
-        "statusDetail": "Scheduled",
+        "status": "in",
+        "statusDetail": "17'",
         "home": {
           "name": "Tottenham Hotspur",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "score": "0"
+          "score": "1"
         },
         "away": {
           "name": "Brighton & Hove Albion",
@@ -3007,7 +3007,7 @@
           },
           {
             "id": "JcJjRYMujPk",
-            "title": "PHILIPPE MEXÈS DE RETOUR À AUXERRE : UNE JOURNÉE PLEINE D'ÉMOTION !",
+            "title": "ON A SUIVI PHILIPPE MEXÈS POUR SON RETOUR À AUXERRE !",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/JcJjRYMujPk/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=JcJjRYMujPk"
@@ -3518,14 +3518,14 @@
           },
           {
             "id": "_VRa1od3u3M",
-            "title": "\"Ça pue, ça me fait peur\", Walid Acherchour s'inquiète pour l'Olympique Lyonnais",
+            "title": "Olympique Lyonnais : Faut-il tirer la sonnette d'alarme ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/_VRa1od3u3M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=_VRa1od3u3M"
           },
           {
             "id": "oLMIVaIjgFI",
-            "title": "Face à l'OL, Mathias Pétricoul explique que l'US Endoume ne jouera ni au Vélodrome ni dans son stade",
+            "title": "US Endoume - OL (Coupe de France) : Le président de l'US Endoume cherche un stade pour la rencontre",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/oLMIVaIjgFI/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=oLMIVaIjgFI"
@@ -3581,7 +3581,7 @@
           },
           {
             "id": "Je0C5nw_4_M",
-            "title": "Pourquoi le retrait d'un point n'est pas une si MAUVAISE NOUVELLE pour l'OM",
+            "title": "\"S'ils n'ont pas fait appel\", un point en moins... ça aurait pu être PIRE pour l'OM ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Je0C5nw_4_M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Je0C5nw_4_M"
