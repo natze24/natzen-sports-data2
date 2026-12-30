@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:36:39.992Z",
+  "updatedAt": "2026-12-30T23:32:36.723Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -3043,14 +3043,14 @@
         "videos": [
           {
             "id": "D4jaFOb9_ZM",
-            "title": "COSTUME OU JOGGING : QUEL EST LE STYLE DES COACHS DE LIGUE 1 ?",
+            "title": "QUI EST LE COACH LE PLUS STYLÉ DE LIGUE 1 ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/D4jaFOb9_ZM/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=D4jaFOb9_ZM"
           },
           {
             "id": "yuVcCEZa47E",
-            "title": "MA PETITE TOURNÉE À AUXERRE ET AU PSG 🎅🏼| Ma petite tournée #3",
+            "title": "ON NOTE LES CLUBS DE LIGUE 1 🤩 | Ma petite tournée #3",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/yuVcCEZa47E/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=yuVcCEZa47E"
@@ -3064,7 +3064,7 @@
           },
           {
             "id": "7DMvl_a57aE",
-            "title": "DANS L'INTIMITÉ DE WILL STILL : UNE JOURNÉE AVEC EMMA À AUXERRE",
+            "title": "WILL STILL : L'HOMME DERRIÈRE L'ENTRAÎNEUR",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/7DMvl_a57aE/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7DMvl_a57aE"
@@ -3085,7 +3085,7 @@
           },
           {
             "id": "Q-4ky_6oQW0",
-            "title": "OL-OM : \"VÉRITÉ\" | SOUS TOUS LES ANGLES",
+            "title": "OL-OM : \"VÉRITÉ\" | SOUS TOUS LES ANGLES, LE FORMAT IMMERSIF DE LIGUE 1+",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Q-4ky_6oQW0/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Q-4ky_6oQW0"
@@ -3469,6 +3469,13 @@
         "openExternal": true,
         "videos": [
           {
+            "id": "Hsxw-18uMO0",
+            "title": "OL : Tolisso, Niakhaté, Greif... des cadres défaillants ?",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/Hsxw-18uMO0/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Hsxw-18uMO0"
+          },
+          {
             "id": "js65-qFybeI",
             "title": "De Bruyne au Paris FC, FAUSSE bonne idée ?",
             "published": "",
@@ -3540,7 +3547,7 @@
           },
           {
             "id": "O71Z1KrJ_ws",
-            "title": "Zaîre-Emery, De Lange, Thauvin... Les vœux de l'After",
+            "title": "Ligue 1 : Transfert, prolongations… Les cadeaux de l'After",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/O71Z1KrJ_ws/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=O71Z1KrJ_ws"
@@ -3596,14 +3603,14 @@
           },
           {
             "id": "_VRa1od3u3M",
-            "title": "OL ? \"Je suis très inquiet pour la suite de la saison\", raconte Acherchour",
+            "title": "Olympique Lyonnais : Faut-il tirer la sonnette d'alarme ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/_VRa1od3u3M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=_VRa1od3u3M"
           },
           {
             "id": "oLMIVaIjgFI",
-            "title": "Qualifié en 16e de finale de Coupe de France, le président de l'US Endoume est l'invité de l'After",
+            "title": "Face à l'OL, Mathias Pétricoul explique que l'US Endoume ne jouera ni au Vélodrome ni dans son stade",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/oLMIVaIjgFI/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=oLMIVaIjgFI"
@@ -3659,7 +3666,7 @@
           },
           {
             "id": "Je0C5nw_4_M",
-            "title": "\"S'ils n'ont pas fait appel\", un point en moins... ça aurait pu être PIRE pour l'OM ?",
+            "title": "Pourquoi le retrait d'un point n'est pas une si MAUVAISE NOUVELLE pour l'OM",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Je0C5nw_4_M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Je0C5nw_4_M"
@@ -3670,13 +3677,6 @@
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Dvw7RWrgHGo/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Dvw7RWrgHGo"
-          },
-          {
-            "id": "BFoSuLXNmHQ",
-            "title": "-1 point infligé par la DNCG... \"Je ne comprends pas que l'OM accepte cette décision !\"",
-            "published": "",
-            "thumbnail": "https://i.ytimg.com/vi/BFoSuLXNmHQ/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=BFoSuLXNmHQ"
           }
         ]
       }
