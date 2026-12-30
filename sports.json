@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:43:30.964Z",
+  "updatedAt": "2026-12-30T19:46:29.863Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -1861,8 +1861,8 @@
       {
         "id": "401878730",
         "date": "2026-12-30T19:30Z",
-        "status": "pre",
-        "statusDetail": "Scheduled",
+        "status": "in",
+        "statusDetail": "16'",
         "home": {
           "name": "Coventry City",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
@@ -1871,14 +1871,14 @@
         "away": {
           "name": "Brentford",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "score": "0"
+          "score": "1"
         }
       },
       {
         "id": "401879193",
         "date": "2026-12-30T19:30Z",
-        "status": "pre",
-        "statusDetail": "Scheduled",
+        "status": "in",
+        "statusDetail": "17'",
         "home": {
           "name": "Crystal Palace",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
@@ -1893,12 +1893,12 @@
       {
         "id": "401879191",
         "date": "2026-12-30T19:30Z",
-        "status": "pre",
-        "statusDetail": "Scheduled",
+        "status": "in",
+        "statusDetail": "16'",
         "home": {
           "name": "Fulham",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "score": "0"
+          "score": "1"
         },
         "away": {
           "name": "Arsenal",
@@ -1909,12 +1909,12 @@
       {
         "id": "401879188",
         "date": "2026-12-30T19:30Z",
-        "status": "pre",
-        "statusDetail": "Scheduled",
+        "status": "in",
+        "statusDetail": "17'",
         "home": {
           "name": "Manchester United",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "0"
+          "score": "1"
         },
         "away": {
           "name": "Sunderland",
@@ -1925,12 +1925,12 @@
       {
         "id": "401879187",
         "date": "2026-12-30T19:30Z",
-        "status": "pre",
-        "statusDetail": "Scheduled",
+        "status": "in",
+        "statusDetail": "16'",
         "home": {
           "name": "Newcastle United",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "score": "0"
+          "score": "1"
         },
         "away": {
           "name": "Nottingham Forest",
@@ -3050,14 +3050,14 @@
           },
           {
             "id": "yuVcCEZa47E",
-            "title": "MA PETITE TOURNÉE À AUXERRE ET AU PSG 🎅🏼| Ma petite tournée #3",
+            "title": "ON NOTE LES CLUBS DE LIGUE 1 🤩 | Ma petite tournée #3",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/yuVcCEZa47E/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=yuVcCEZa47E"
           },
           {
             "id": "5GVTbjgEr8M",
-            "title": "LE MANS FC : L'HISTOIRE D'UN CLUB AU RYTHME DES 24 HEURES",
+            "title": "LE MANS FC : DE LA 6E DIVISION À LA LIGUE 1, L'INCROYABLE RENAISSANCE",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/5GVTbjgEr8M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=5GVTbjgEr8M"
@@ -3085,14 +3085,14 @@
           },
           {
             "id": "Q-4ky_6oQW0",
-            "title": "OL-OM : \"VÉRITÉ\" | SOUS TOUS LES ANGLES",
+            "title": "OL-OM : \"VÉRITÉ\" | SOUS TOUS LES ANGLES, LE FORMAT IMMERSIF DE LIGUE 1+",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Q-4ky_6oQW0/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Q-4ky_6oQW0"
           },
           {
             "id": "nAsgn17DTrU",
-            "title": "UNE JOURNÉE AVEC VALÉRIEN ISMAËL, LE NOUVEL ENTRAÎNEUR DU HAC",
+            "title": "INTENSITÉ, EXIGENCE, TRAVAIL : DANS LA MÉTHODE VALÉRIEN ISMAËL | INSIDE EXCLUSIF",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/nAsgn17DTrU/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=nAsgn17DTrU"
@@ -3106,7 +3106,7 @@
           },
           {
             "id": "iF7_3lZmCCo",
-            "title": "Le TOP SKILLS de la 14e journée de Ligue1 McDonald's 26/27",
+            "title": "Le FESTIVAL de Gessime Yassine 💨| Top Skills 14e journée - Ligue1 McDonald's 26/27",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/iF7_3lZmCCo/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=iF7_3lZmCCo"
@@ -3596,14 +3596,14 @@
           },
           {
             "id": "_VRa1od3u3M",
-            "title": "OL ? \"Je suis très inquiet pour la suite de la saison\", raconte Acherchour",
+            "title": "\"Ça pue, ça me fait peur\", Walid Acherchour s'inquiète pour l'Olympique Lyonnais",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/_VRa1od3u3M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=_VRa1od3u3M"
           },
           {
             "id": "oLMIVaIjgFI",
-            "title": "US Endoume - OL (Coupe de France) : Le président de l'US Endoume cherche un stade pour la rencontre",
+            "title": "Face à l'OL, Mathias Pétricoul explique que l'US Endoume ne jouera ni au Vélodrome ni dans son stade",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/oLMIVaIjgFI/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=oLMIVaIjgFI"
@@ -3659,7 +3659,7 @@
           },
           {
             "id": "Je0C5nw_4_M",
-            "title": "\"S'ils n'ont pas fait appel\", un point en moins... ça aurait pu être PIRE pour l'OM ?",
+            "title": "Pourquoi le retrait d'un point n'est pas une si MAUVAISE NOUVELLE pour l'OM",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Je0C5nw_4_M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Je0C5nw_4_M"
