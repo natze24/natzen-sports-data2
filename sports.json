@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:46:29.863Z",
+  "updatedAt": "2026-12-30T20:39:23.838Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -1862,23 +1862,23 @@
         "id": "401878730",
         "date": "2026-12-30T19:30Z",
         "status": "in",
-        "statusDetail": "16'",
+        "statusDetail": "49'",
         "home": {
           "name": "Coventry City",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "score": "0"
+          "score": "1"
         },
         "away": {
           "name": "Brentford",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "score": "1"
+          "score": "2"
         }
       },
       {
         "id": "401879193",
         "date": "2026-12-30T19:30Z",
         "status": "in",
-        "statusDetail": "17'",
+        "statusDetail": "46'",
         "home": {
           "name": "Crystal Palace",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
@@ -1894,7 +1894,7 @@
         "id": "401879191",
         "date": "2026-12-30T19:30Z",
         "status": "in",
-        "statusDetail": "16'",
+        "statusDetail": "51'",
         "home": {
           "name": "Fulham",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
@@ -1903,14 +1903,14 @@
         "away": {
           "name": "Arsenal",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "score": "0"
+          "score": "2"
         }
       },
       {
         "id": "401879188",
         "date": "2026-12-30T19:30Z",
         "status": "in",
-        "statusDetail": "17'",
+        "statusDetail": "51'",
         "home": {
           "name": "Manchester United",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
@@ -1926,27 +1926,27 @@
         "id": "401879187",
         "date": "2026-12-30T19:30Z",
         "status": "in",
-        "statusDetail": "16'",
+        "statusDetail": "50'",
         "home": {
           "name": "Newcastle United",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "score": "1"
+          "score": "2"
         },
         "away": {
           "name": "Nottingham Forest",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "0"
+          "score": "1"
         }
       },
       {
         "id": "401879194",
         "date": "2026-12-30T20:15Z",
-        "status": "pre",
-        "statusDetail": "Scheduled",
+        "status": "in",
+        "statusDetail": "23'",
         "home": {
           "name": "Aston Villa",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "score": "0"
+          "score": "1"
         },
         "away": {
           "name": "Liverpool",
@@ -1957,8 +1957,8 @@
       {
         "id": "401879189",
         "date": "2026-12-30T20:15Z",
-        "status": "pre",
-        "statusDetail": "Scheduled",
+        "status": "in",
+        "statusDetail": "24'",
         "home": {
           "name": "Ipswich Town",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
@@ -3050,7 +3050,7 @@
           },
           {
             "id": "yuVcCEZa47E",
-            "title": "ON NOTE LES CLUBS DE LIGUE 1 🤩 | Ma petite tournée #3",
+            "title": "MA PETITE TOURNÉE À AUXERRE ET AU PSG 🎅🏼| Ma petite tournée #3",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/yuVcCEZa47E/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=yuVcCEZa47E"
@@ -3064,7 +3064,7 @@
           },
           {
             "id": "7DMvl_a57aE",
-            "title": "UNE JOURNÉE AVEC WILL STILL ET EMMA : BIEN LOIN DES TERRAINS",
+            "title": "DANS L'INTIMITÉ DE WILL STILL : UNE JOURNÉE AVEC EMMA À AUXERRE",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/7DMvl_a57aE/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7DMvl_a57aE"
@@ -3085,7 +3085,7 @@
           },
           {
             "id": "Q-4ky_6oQW0",
-            "title": "OL-OM : \"VÉRITÉ\" | SOUS TOUS LES ANGLES, LE FORMAT IMMERSIF DE LIGUE 1+",
+            "title": "SOUS TOUS LES ANGLES : \"VÉRITÉ\" | OL-OM (1-2)",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Q-4ky_6oQW0/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Q-4ky_6oQW0"
@@ -3596,14 +3596,14 @@
           },
           {
             "id": "_VRa1od3u3M",
-            "title": "\"Ça pue, ça me fait peur\", Walid Acherchour s'inquiète pour l'Olympique Lyonnais",
+            "title": "OL ? \"Je suis très inquiet pour la suite de la saison\", raconte Acherchour",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/_VRa1od3u3M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=_VRa1od3u3M"
           },
           {
             "id": "oLMIVaIjgFI",
-            "title": "Face à l'OL, Mathias Pétricoul explique que l'US Endoume ne jouera ni au Vélodrome ni dans son stade",
+            "title": "US Endoume - OL (Coupe de France) : Le président de l'US Endoume cherche un stade pour la rencontre",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/oLMIVaIjgFI/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=oLMIVaIjgFI"
@@ -3659,7 +3659,7 @@
           },
           {
             "id": "Je0C5nw_4_M",
-            "title": "Pourquoi le retrait d'un point n'est pas une si MAUVAISE NOUVELLE pour l'OM",
+            "title": "\"S'ils n'ont pas fait appel\", un point en moins... ça aurait pu être PIRE pour l'OM ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Je0C5nw_4_M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Je0C5nw_4_M"
