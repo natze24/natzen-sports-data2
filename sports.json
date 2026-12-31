@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:10:05.337Z",
+  "updatedAt": "2026-12-31T13:31:57.843Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -2832,6 +2832,13 @@
         "openExternal": true,
         "videos": [
           {
+            "id": "qMj_UaKTdhI",
+            "title": "Comment le vestiaire olympien appréhende le mercato ? La réponse d'Abdelli",
+            "published": "2026-12-31T13:15:34+00:00",
+            "thumbnail": "https://i.ytimg.com/vi/qMj_UaKTdhI/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=qMj_UaKTdhI"
+          },
+          {
             "id": "cGCKe9zYNUM",
             "title": "\"Décidément, c'est la saison des premières\", Genesio ne digère pas la sanction de la DNCG",
             "published": "2026-12-18T13:43:50+00:00",
@@ -2928,13 +2935,6 @@
             "published": "2026-11-29T20:14:54+00:00",
             "thumbnail": "https://i.ytimg.com/vi/ecdSeCYRKeA/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=ecdSeCYRKeA"
-          },
-          {
-            "id": "gk5fyn6A3g0",
-            "title": "Genesio : \"Le jeu de l'équipe ressemble de plus en plus à ce que j'ai envie de voir\"",
-            "published": "2026-11-29T18:05:03+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/gk5fyn6A3g0/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=gk5fyn6A3g0"
           }
         ]
       }
@@ -2954,7 +2954,7 @@
           },
           {
             "id": "D4jaFOb9_ZM",
-            "title": "COSTUME OU JOGGING : QUEL EST LE STYLE DES COACHS DE LIGUE 1 ?",
+            "title": "QUI EST LE COACH LE PLUS STYLÉ DE LIGUE 1 ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/D4jaFOb9_ZM/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=D4jaFOb9_ZM"
@@ -2975,7 +2975,7 @@
           },
           {
             "id": "7DMvl_a57aE",
-            "title": "DANS L'INTIMITÉ DE WILL STILL : UNE JOURNÉE AVEC EMMA À AUXERRE",
+            "title": "WILL STILL : L'HOMME DERRIÈRE L'ENTRAÎNEUR",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/7DMvl_a57aE/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7DMvl_a57aE"
@@ -2996,7 +2996,7 @@
           },
           {
             "id": "Q-4ky_6oQW0",
-            "title": "OL-OM : \"VÉRITÉ\" | SOUS TOUS LES ANGLES, LE FORMAT IMMERSIF DE LIGUE 1+",
+            "title": "SOUS TOUS LES ANGLES : \"VÉRITÉ\" | OL-OM (1-2)",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Q-4ky_6oQW0/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Q-4ky_6oQW0"
@@ -3570,7 +3570,7 @@
           },
           {
             "id": "Je0C5nw_4_M",
-            "title": "Pourquoi le retrait d'un point n'est pas une si MAUVAISE NOUVELLE pour l'OM",
+            "title": "\"S'ils n'ont pas fait appel\", un point en moins... ça aurait pu être PIRE pour l'OM ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Je0C5nw_4_M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Je0C5nw_4_M"
