@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:40:21.821Z",
+  "updatedAt": "2026-12-31T20:35:28.466Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -2954,7 +2954,7 @@
           },
           {
             "id": "D4jaFOb9_ZM",
-            "title": "QUI EST LE COACH LE PLUS STYLÉ DE LIGUE 1 ?",
+            "title": "COSTUME OU JOGGING : QUEL EST LE STYLE DES COACHS DE LIGUE 1 ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/D4jaFOb9_ZM/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=D4jaFOb9_ZM"
@@ -2968,14 +2968,14 @@
           },
           {
             "id": "5GVTbjgEr8M",
-            "title": "LE MANS FC : LE NOUVEAU PROJET QUI VEUT FAIRE RÊVER LA VILLE",
+            "title": "LE MANS FC : DE LA 6E DIVISION À LA LIGUE 1, L'INCROYABLE RENAISSANCE",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/5GVTbjgEr8M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=5GVTbjgEr8M"
           },
           {
             "id": "7DMvl_a57aE",
-            "title": "UNE JOURNÉE AVEC WILL STILL ET EMMA : BIEN LOIN DES TERRAINS",
+            "title": "DANS L'INTIMITÉ DE WILL STILL : UNE JOURNÉE AVEC EMMA À AUXERRE",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/7DMvl_a57aE/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7DMvl_a57aE"
@@ -2996,7 +2996,7 @@
           },
           {
             "id": "Q-4ky_6oQW0",
-            "title": "OL-OM : \"VÉRITÉ\" | SOUS TOUS LES ANGLES, LE FORMAT IMMERSIF DE LIGUE 1+",
+            "title": "SOUS TOUS LES ANGLES : \"VÉRITÉ\" | OL-OM (1-2)",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Q-4ky_6oQW0/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Q-4ky_6oQW0"
@@ -3373,8 +3373,22 @@
         "openExternal": true,
         "videos": [
           {
+            "id": "zdYs6fV5Sp8",
+            "title": "\"L'OM DOIT SE DÉBARRASSER DU BOULET PAIXAO\"",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/zdYs6fV5Sp8/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=zdYs6fV5Sp8"
+          },
+          {
+            "id": "hNul2x6juAs",
+            "title": "Ligue 1 : Les TOPS Thauvin, Sinayoko et De Lange",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/hNul2x6juAs/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=hNul2x6juAs"
+          },
+          {
             "id": "Qxhf6oPt8fU",
-            "title": "Mercato de l’OM : pourquoi Mokolo préfère ne pas toucher à l’effectif",
+            "title": "OM : “Aucun mouvement au mercato va apporter de la stabilité”, souligne Mokolo",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Qxhf6oPt8fU/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Qxhf6oPt8fU"
@@ -3514,14 +3528,14 @@
           },
           {
             "id": "_VRa1od3u3M",
-            "title": "Olympique Lyonnais : Faut-il tirer la sonnette d'alarme ?",
+            "title": "OL ? \"Je suis très inquiet pour la suite de la saison\", raconte Acherchour",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/_VRa1od3u3M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=_VRa1od3u3M"
           },
           {
             "id": "oLMIVaIjgFI",
-            "title": "US Endoume - OL (Coupe de France) : Le président de l'US Endoume cherche un stade pour la rencontre",
+            "title": "Qualifié en 16e de finale de Coupe de France, le président de l'US Endoume est l'invité de l'After",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/oLMIVaIjgFI/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=oLMIVaIjgFI"
@@ -3567,20 +3581,6 @@
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/DNioP9nxMzQ/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=DNioP9nxMzQ"
-          },
-          {
-            "id": "YNa-emO9Tps",
-            "title": "OM DNCG : \"c'est sévère\", trouve acherchour",
-            "published": "",
-            "thumbnail": "https://i.ytimg.com/vi/YNa-emO9Tps/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=YNa-emO9Tps"
-          },
-          {
-            "id": "Je0C5nw_4_M",
-            "title": "\"S'ils n'ont pas fait appel\", un point en moins... ça aurait pu être PIRE pour l'OM ?",
-            "published": "",
-            "thumbnail": "https://i.ytimg.com/vi/Je0C5nw_4_M/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Je0C5nw_4_M"
           }
         ]
       }
