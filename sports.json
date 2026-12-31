@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:49:21.807Z",
+  "updatedAt": "2026-12-31T15:43:50.967Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -2832,6 +2832,13 @@
         "openExternal": true,
         "videos": [
           {
+            "id": "WonQIr3sU5E",
+            "title": "TOP CONF : les vérités de Genesio sur le mercato, le rêve d'un titre et les ambitions d'Abdelli",
+            "published": "2026-12-31T14:52:24+00:00",
+            "thumbnail": "https://i.ytimg.com/vi/WonQIr3sU5E/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=WonQIr3sU5E"
+          },
+          {
             "id": "xSsADOx-pdA",
             "title": "Genesio annonce la couleur pour le mercato hivernal !",
             "published": "2026-12-31T14:31:51+00:00",
@@ -2928,13 +2935,6 @@
             "published": "2026-12-04T10:06:15+00:00",
             "thumbnail": "https://i.ytimg.com/vi/O6I4yz8cXtI/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=O6I4yz8cXtI"
-          },
-          {
-            "id": "01vMriRt0Lk",
-            "title": "OM - Gouiri répond à l'intérêt du Bayern Munich !",
-            "published": "2026-12-04T09:39:38+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/01vMriRt0Lk/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=01vMriRt0Lk"
           }
         ]
       }
@@ -2954,14 +2954,14 @@
           },
           {
             "id": "D4jaFOb9_ZM",
-            "title": "QUI EST LE COACH LE PLUS STYLÉ DE LIGUE 1 ?",
+            "title": "COSTUME OU JOGGING : QUEL EST LE STYLE DES COACHS DE LIGUE 1 ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/D4jaFOb9_ZM/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=D4jaFOb9_ZM"
           },
           {
             "id": "yuVcCEZa47E",
-            "title": "ON NOTE LES CLUBS DE LIGUE 1 🤩 | Ma petite tournée #3",
+            "title": "MA PETITE TOURNÉE À AUXERRE ET AU PSG 🎅🏼| Ma petite tournée #3",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/yuVcCEZa47E/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=yuVcCEZa47E"
@@ -2975,7 +2975,7 @@
           },
           {
             "id": "7DMvl_a57aE",
-            "title": "WILL STILL : L'HOMME DERRIÈRE L'ENTRAÎNEUR",
+            "title": "UNE JOURNÉE AVEC WILL STILL ET EMMA : BIEN LOIN DES TERRAINS",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/7DMvl_a57aE/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7DMvl_a57aE"
@@ -3374,7 +3374,7 @@
         "videos": [
           {
             "id": "Hsxw-18uMO0",
-            "title": "OL : Tolisso, Niakhaté, Greif... des cadres défaillants ?",
+            "title": "\"Cadres de l'OL : Prenez vos responsabilités en 2027 !\"",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Hsxw-18uMO0/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Hsxw-18uMO0"
@@ -3507,14 +3507,14 @@
           },
           {
             "id": "_VRa1od3u3M",
-            "title": "\"Ça pue, ça me fait peur\", Walid Acherchour s'inquiète pour l'Olympique Lyonnais",
+            "title": "Olympique Lyonnais : Faut-il tirer la sonnette d'alarme ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/_VRa1od3u3M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=_VRa1od3u3M"
           },
           {
             "id": "oLMIVaIjgFI",
-            "title": "Face à l'OL, Mathias Pétricoul explique que l'US Endoume ne jouera ni au Vélodrome ni dans son stade",
+            "title": "US Endoume - OL (Coupe de France) : Le président de l'US Endoume cherche un stade pour la rencontre",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/oLMIVaIjgFI/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=oLMIVaIjgFI"
@@ -3570,7 +3570,7 @@
           },
           {
             "id": "Je0C5nw_4_M",
-            "title": "Pourquoi le retrait d'un point n'est pas une si MAUVAISE NOUVELLE pour l'OM",
+            "title": "\"S'ils n'ont pas fait appel\", un point en moins... ça aurait pu être PIRE pour l'OM ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Je0C5nw_4_M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Je0C5nw_4_M"
