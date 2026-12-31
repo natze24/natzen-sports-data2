@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:12:02.894Z",
+  "updatedAt": "2026-12-31T09:18:31.607Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -2946,8 +2946,15 @@
         "openExternal": true,
         "videos": [
           {
+            "id": "v_1e7FaaVM4",
+            "title": "TOUS les BUTS du mois de DÉCEMBRE | Ligue 1 Mcdonald's saison 26/27",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/v_1e7FaaVM4/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=v_1e7FaaVM4"
+          },
+          {
             "id": "D4jaFOb9_ZM",
-            "title": "QUI EST LE COACH LE PLUS STYLÉ DE LIGUE 1 ?",
+            "title": "COSTUME OU JOGGING : QUEL EST LE STYLE DES COACHS DE LIGUE 1 ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/D4jaFOb9_ZM/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=D4jaFOb9_ZM"
@@ -2968,7 +2975,7 @@
           },
           {
             "id": "7DMvl_a57aE",
-            "title": "DANS L'INTIMITÉ DE WILL STILL : UNE JOURNÉE AVEC EMMA À AUXERRE",
+            "title": "WILL STILL : L'HOMME DERRIÈRE L'ENTRAÎNEUR",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/7DMvl_a57aE/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7DMvl_a57aE"
@@ -3357,13 +3364,6 @@
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/PrnPqZIpJtk/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=PrnPqZIpJtk"
-          },
-          {
-            "id": "HKTGZkYpux8",
-            "title": "STADE BRESTOIS 29 - PARIS FC (1-0) | 12e journée - Ligue 1 McDonald's 26/27",
-            "published": "",
-            "thumbnail": "https://i.ytimg.com/vi/HKTGZkYpux8/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=HKTGZkYpux8"
           }
         ]
       },
@@ -3374,7 +3374,7 @@
         "videos": [
           {
             "id": "Hsxw-18uMO0",
-            "title": "OL : Tolisso, Niakhaté, Greif... des cadres défaillants ?",
+            "title": "\"Cadres de l'OL : Prenez vos responsabilités en 2027 !\"",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Hsxw-18uMO0/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Hsxw-18uMO0"
@@ -3514,7 +3514,7 @@
           },
           {
             "id": "oLMIVaIjgFI",
-            "title": "Face à l'OL, Mathias Pétricoul explique que l'US Endoume ne jouera ni au Vélodrome ni dans son stade",
+            "title": "Qualifié en 16e de finale de Coupe de France, le président de l'US Endoume est l'invité de l'After",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/oLMIVaIjgFI/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=oLMIVaIjgFI"
@@ -3570,7 +3570,7 @@
           },
           {
             "id": "Je0C5nw_4_M",
-            "title": "Pourquoi le retrait d'un point n'est pas une si MAUVAISE NOUVELLE pour l'OM",
+            "title": "\"S'ils n'ont pas fait appel\", un point en moins... ça aurait pu être PIRE pour l'OM ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Je0C5nw_4_M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Je0C5nw_4_M"
