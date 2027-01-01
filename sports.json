@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:15:40.602Z",
+  "updatedAt": "2027-01-01T12:09:54.446Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -2968,14 +2968,14 @@
           },
           {
             "id": "yuVcCEZa47E",
-            "title": "MA PETITE TOURNÉE À AUXERRE ET AU PSG 🎅🏼| Ma petite tournée #3",
+            "title": "ON NOTE LES CLUBS DE LIGUE 1 🤩 | Ma petite tournée #3",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/yuVcCEZa47E/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=yuVcCEZa47E"
           },
           {
             "id": "5GVTbjgEr8M",
-            "title": "LE MANS FC : DE LA 6E DIVISION À LA LIGUE 1, L'INCROYABLE RENAISSANCE",
+            "title": "LE MANS FC : LE NOUVEAU PROJET QUI VEUT FAIRE RÊVER LA VILLE",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/5GVTbjgEr8M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=5GVTbjgEr8M"
@@ -3003,7 +3003,7 @@
           },
           {
             "id": "Q-4ky_6oQW0",
-            "title": "SOUS TOUS LES ANGLES : \"VÉRITÉ\" | OL-OM (1-2)",
+            "title": "OL-OM : \"VÉRITÉ\" | SOUS TOUS LES ANGLES",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Q-4ky_6oQW0/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Q-4ky_6oQW0"
@@ -3373,6 +3373,20 @@
         "openExternal": true,
         "videos": [
           {
+            "id": "eL6UZA8Dbi0",
+            "title": "\"Gouiri, Aguerd, Hojbjerg... Les cadres répondent présent cette saison.\"",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/eL6UZA8Dbi0/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=eL6UZA8Dbi0"
+          },
+          {
+            "id": "x1szGVu3Ybs",
+            "title": "Le top 3 Ligue 1 de Chanot",
+            "published": "",
+            "thumbnail": "https://i.ytimg.com/vi/x1szGVu3Ybs/hqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=x1szGVu3Ybs"
+          },
+          {
             "id": "zdYs6fV5Sp8",
             "title": "\"L'OM DOIT SE DÉBARRASSER DU BOULET PAIXAO\"",
             "published": "",
@@ -3388,7 +3402,7 @@
           },
           {
             "id": "Qxhf6oPt8fU",
-            "title": "OM : “Aucun mouvement au mercato va apporter de la stabilité”, souligne Mokolo",
+            "title": "Pas de recrues ni de départs à l’OM : le choix de la stabilité ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Qxhf6oPt8fU/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Qxhf6oPt8fU"
@@ -3535,7 +3549,7 @@
           },
           {
             "id": "oLMIVaIjgFI",
-            "title": "Qualifié en 16e de finale de Coupe de France, le président de l'US Endoume est l'invité de l'After",
+            "title": "US Endoume - OL (Coupe de France) : Le président de l'US Endoume cherche un stade pour la rencontre",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/oLMIVaIjgFI/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=oLMIVaIjgFI"
@@ -3567,20 +3581,6 @@
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/T1ufWnbKiLI/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=T1ufWnbKiLI"
-          },
-          {
-            "id": "NdvswaJCW88",
-            "title": "Coupe de France : \"Le PSG donne beaucoup de respect à ses adversaires\", salue Maxime Chanot",
-            "published": "",
-            "thumbnail": "https://i.ytimg.com/vi/NdvswaJCW88/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NdvswaJCW88"
-          },
-          {
-            "id": "DNioP9nxMzQ",
-            "title": "OM : “Je trouve que les sanctions contre l'OM sont disproportionnées”, avoue Gautreau",
-            "published": "",
-            "thumbnail": "https://i.ytimg.com/vi/DNioP9nxMzQ/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=DNioP9nxMzQ"
           }
         ]
       }
