@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:02:14.494Z",
+  "updatedAt": "2027-01-02T02:51:28.124Z",
   "ligue1": {
     "name": "Ligue 1",
     "channelKeywords": [
@@ -2718,113 +2718,7 @@
         "id": "troisiemeMiTemps",
         "name": "3ème Mi-Temps",
         "openExternal": true,
-        "videos": [
-          {
-            "id": "RMQcH6iEzMM",
-            "title": "PAOK 0-1-OM : comment l'OM a éteint le volcan",
-            "published": "2022-04-14T22:23:38+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/RMQcH6iEzMM/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=RMQcH6iEzMM"
-          },
-          {
-            "id": "yqw6VI9Iw84",
-            "title": "Reims 0-1-OM : \"um golaço\" pour Gerson !",
-            "published": "2022-04-24T22:15:12+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/yqw6VI9Iw84/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=yqw6VI9Iw84"
-          },
-          {
-            "id": "CwCQP9iUa3Q",
-            "title": "Feyenoord 3-2-OM : comment l'OM s'est-il sabordé ?",
-            "published": "2022-04-28T22:11:42+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/CwCQP9iUa3Q/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=CwCQP9iUa3Q"
-          },
-          {
-            "id": "e2iL3CviaIw",
-            "title": "OM 0-3 Lyon : Milik au coeur des débats",
-            "published": "2022-05-01T21:55:39+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/e2iL3CviaIw/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=e2iL3CviaIw"
-          },
-          {
-            "id": "qn0scKBvfj4",
-            "title": "OM 0-0 Feyenoord : tout ça pour ça ?",
-            "published": "2022-05-05T22:29:19+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/qn0scKBvfj4/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=qn0scKBvfj4"
-          },
-          {
-            "id": "muaSQv2VweI",
-            "title": "Lorient 0-3 OM : rassurant avant Rennes ?",
-            "published": "2022-05-08T18:01:56+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/muaSQv2VweI/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=muaSQv2VweI"
-          },
-          {
-            "id": "T5ehNx3OdmE",
-            "title": "Rennes 2-0 OM : le pire match de la saison de l'OM ?",
-            "published": "2022-05-14T22:28:17+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/T5ehNx3OdmE/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=T5ehNx3OdmE"
-          },
-          {
-            "id": "d1_c-njbxgY",
-            "title": "OM 4-0 Strasbourg : quelle soirée incroyable !",
-            "published": "2022-05-21T22:16:26+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/d1_c-njbxgY/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=d1_c-njbxgY"
-          },
-          {
-            "id": "6ocfbqLForw",
-            "title": "OM 4-1 Brest : L'OM a-t-il assuré la qualification en Ligue des champions après cette victoire ?",
-            "published": "2025-04-27T21:32:50+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/6ocfbqLForw/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=6ocfbqLForw"
-          },
-          {
-            "id": "XpstPNbJ0wM",
-            "title": "LILLE 1-1 OM : Faut-il être réellement frustré ?",
-            "published": "2025-05-04T21:45:06+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/XpstPNbJ0wM/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=XpstPNbJ0wM"
-          },
-          {
-            "id": "9wwLGFi31GU",
-            "title": "Vivez Real - OM avec l'équipe du Phocéen !",
-            "published": "2025-09-16T22:33:37+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/9wwLGFi31GU/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=9wwLGFi31GU"
-          },
-          {
-            "id": "4PLsonFRr94",
-            "title": "Toulouse 0-1 OM : le match avec la team Phocéen !",
-            "published": "2026-03-07T23:21:21+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/4PLsonFRr94/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=4PLsonFRr94"
-          },
-          {
-            "id": "nnEu0vs4gzo",
-            "title": "OM 1-0 Auxerre : Revivez le match !",
-            "published": "2026-03-13T23:04:33+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/nnEu0vs4gzo/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=nnEu0vs4gzo"
-          },
-          {
-            "id": "xzAtPSmRdnQ",
-            "title": "Revivez OM- Lille avec l'équipe du Phocéen",
-            "published": "2026-03-22T19:43:35+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/xzAtPSmRdnQ/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=xzAtPSmRdnQ"
-          },
-          {
-            "id": "B6xgL-eIvqk",
-            "title": "Revivez le match OM-Metz avec l'équipe du Phocéen !",
-            "published": "2026-04-10T22:22:26+00:00",
-            "thumbnail": "https://i.ytimg.com/vi/B6xgL-eIvqk/hqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=B6xgL-eIvqk"
-          }
-        ]
+        "videos": []
       },
       {
         "id": "conferencesPresse",
@@ -2961,7 +2855,7 @@
           },
           {
             "id": "D4jaFOb9_ZM",
-            "title": "QUI EST LE COACH LE PLUS STYLÉ DE LIGUE 1 ?",
+            "title": "L'HABIT FAIT-IL LE COACH ? ON A ANALYSÉ LE STYLE DES ENTRAÎNEURS DE LIGUE 1 !",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/D4jaFOb9_ZM/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=D4jaFOb9_ZM"
@@ -2975,14 +2869,14 @@
           },
           {
             "id": "5GVTbjgEr8M",
-            "title": "LE MANS FC : LE NOUVEAU PROJET QUI VEUT FAIRE RÊVER LA VILLE",
+            "title": "LE MANS FC : DE LA 6E DIVISION À LA LIGUE 1, L'INCROYABLE RENAISSANCE",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/5GVTbjgEr8M/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=5GVTbjgEr8M"
           },
           {
             "id": "7DMvl_a57aE",
-            "title": "DANS L'INTIMITÉ DE WILL STILL : UNE JOURNÉE AVEC EMMA À AUXERRE",
+            "title": "UNE JOURNÉE AVEC WILL STILL ET EMMA : BIEN LOIN DES TERRAINS",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/7DMvl_a57aE/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7DMvl_a57aE"
@@ -3003,7 +2897,7 @@
           },
           {
             "id": "Q-4ky_6oQW0",
-            "title": "OL-OM : \"VÉRITÉ\" | SOUS TOUS LES ANGLES, LE FORMAT IMMERSIF DE LIGUE 1+",
+            "title": "SOUS TOUS LES ANGLES : \"VÉRITÉ\" | OL-OM (1-2)",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/Q-4ky_6oQW0/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Q-4ky_6oQW0"
@@ -3024,7 +2918,7 @@
           },
           {
             "id": "iF7_3lZmCCo",
-            "title": "Le TOP SKILLS de la 14e journée de Ligue1 McDonald's 26/27",
+            "title": "Le FESTIVAL de Gessime Yassine 💨| Top Skills 14e journée - Ligue1 McDonald's 26/27",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/iF7_3lZmCCo/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=iF7_3lZmCCo"
@@ -3374,7 +3268,7 @@
         "videos": [
           {
             "id": "LrapiT917Cw",
-            "title": "AS Monaco : \"Régularité\", Filipe Luis fait ses résolutions 2027 !",
+            "title": "AS Monaco : \"Régularité\" comme maître-mot… la fin des montagnes russes en 2027 ?",
             "published": "",
             "thumbnail": "https://i.ytimg.com/vi/LrapiT917Cw/hqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=LrapiT917Cw"
